@@ -23,7 +23,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,mongodb,github,vscode" />
 </p><p align="center">
-  <img src="https://img.shields.io/badge/Replit-667881?style=for-the-badge&logo=replit&logoColor=white">
   <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=termux&logoColor=white">
   <img src="https://img.shields.io/badge/SquareCloud-5C6BC0?style=for-the-badge&logo=googlecloud&logoColor=white">
 </p>---
