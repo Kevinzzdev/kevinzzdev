@@ -1,4 +1,4 @@
-<h1 align="center" style="color: #F7B42C; font-size: 50px;">🎉 Bem-vindo ao Universo de Octam! 🎉</h1><p align="center">
+<h1 align="center" style="color: #F7B42C; font-size: 50px;">🎉 Bem-vindo ao Universo de Kevinzz! 🎉</h1><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=F7B42C&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Desenvolvedor+Web+Completo;Criando+Bots+e+Automações+Incríveis;Sempre+aprendendo+e+compartilhando+conhecimento!" alt="Typing SVG" />
 </p><h3 align="center">💻 Full Stack Developer • Web • Bots • Games</h3><div align="center">
   <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="350" alt="Coding GIF">
